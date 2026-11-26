@@ -1,0 +1,67 @@
+import day_1.Missing_Number;
+import day_1.Second_Largest_Element;
+import day_1.Zeros_To_End;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        //For Second_Largest_Eement (QUESTION NUMBER 1)
+
+        int[] list = {10, 5, 20, 8, 20, 15};
+
+        System.out.println(Second_Largest_Element.locate_sec_largest(list));
+
+        //Sir, please I tried using ArrayList<int> rather than int[],
+        // but I couldn't declare the list and initialise it immediately. Please sir is that normal??
+        // And sir, please what is the diference between int[] and ArrayList<int> and List<int>
+
+        //==============================================================================================================
+
+
+
+
+
+        //For Zeros_To_End (QUESTION NUMBER 2)
+
+        List<Integer> list2 = new ArrayList<>();
+
+        list2.add(0);
+        list2.add(1);
+        list2.add(0);
+        list2.add(3);
+        list2.add(12);
+        list2.add(0);
+        list2.add(5);
+
+        System.out.println(Zeros_To_End.move_zeros_to_end(list2));
+
+        //==============================================================================================================
+
+
+
+
+
+
+
+
+
+        //For Zeros_To_End (QUESTION NUMBER 2)
+
+        List<Integer> list3 = new ArrayList<>();
+
+        list3.add(3);
+        list3.add(0);
+        list3.add(1);
+        list3.add(4);
+        list3.add(5);
+
+        System.out.println(Missing_Number.locate_missing_num(list3));
+
+
+    }
+
+}
