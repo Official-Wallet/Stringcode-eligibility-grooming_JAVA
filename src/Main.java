@@ -1,6 +1,8 @@
 import day_1.Missing_Number;
 import day_1.Second_Largest_Element;
 import day_1.Zeros_To_End;
+import day_2.Reverse_Words_In_String;
+import day_2.Valid_Palindrome;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -8,6 +10,21 @@ import java.util.List;
 public class Main {
 
     public static void main(String[] args) {
+
+//       I00                0              \\        //            //||
+//       I   0             0  0             \\      //            // ||
+//       I I0  0          0 00 0             \\    //            //  ||
+//       I I 0  0        0 0  0 0             \\  //                 ||
+//       I I  0 0       0 000000 0             ||||                  ||
+//       I I 0  0      0 0      0 0            ||||                  ||
+//       I I0  0      0 0        0 0           ||||                  ||
+//       I   0       0 0          0 0          ||||                  ||
+//       I00        0 0            0 0         ||||             I)))))))))))I
+
+
+
+
+
 
         //For Second_Largest_Eement (QUESTION NUMBER 1)
 
@@ -61,6 +78,30 @@ public class Main {
 
         System.out.println(Missing_Number.locate_missing_num(list3));
 
+
+
+
+
+
+        //==============================================================================================================
+
+//       I00                0              \\        //            //000
+//       I   0             0  0             \\      //            //     00
+//       I I0  0          0 00 0             \\    //            //        00
+//       I I 0  0        0 0  0 0             \\  //                        00
+//       I I  0 0       0 000000 0             ||||                        00
+//       I I 0  0      0 0      0 0            ||||                    00
+//       I I0  0      0 0        0 0           ||||                00
+//       I   0       0 0          0 0          ||||              00
+//       I00        0 0            0 0         ||||             I)))))))))))I
+
+
+
+        //For Reverse_Words_In_String (QUESTION NUMBER 1)
+        System.out.println(Reverse_Words_In_String.reverse_string("  I love learning C#  "));
+
+        //For Valid_Palindrome (QUESTION NUMBER 2)
+        System.out.println(Valid_Palindrome.palindrome("A man, a plan, a canal: Panama"));
 
     }
 
