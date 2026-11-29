@@ -1,6 +1,7 @@
 import day_1.Missing_Number;
 import day_1.Second_Largest_Element;
 import day_1.Zeros_To_End;
+import day_2.First_Non_Repeating_Chars;
 import day_2.Reverse_Words_In_String;
 import day_2.Valid_Palindrome;
 
@@ -102,6 +103,9 @@ public class Main {
 
         //For Valid_Palindrome (QUESTION NUMBER 2)
         System.out.println(Valid_Palindrome.palindrome("A man, a plan, a canal: Panama"));
+
+        //For First_Non_Repeating_Chars (QUESTION NUMBER 3)
+        System.out.println(First_Non_Repeating_Chars.first_non_repeating_char("swiss"));
 
     }
 
