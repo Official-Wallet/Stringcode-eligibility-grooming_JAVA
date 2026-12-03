@@ -4,6 +4,7 @@ import day_1.Zeros_To_End;
 import day_2.First_Non_Repeating_Chars;
 import day_2.Reverse_Words_In_String;
 import day_2.Valid_Palindrome;
+import day_3.Valid_Anagram;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -31,7 +32,7 @@ public class Main {
 
         int[] list = {10, 5, 20, 8, 20, 15};
 
-        System.out.println(Second_Largest_Element.locate_sec_largest(list));
+//        System.out.println(Second_Largest_Element.locate_sec_largest(list));
 
         //Sir, please I tried using ArrayList<int> rather than int[],
         // but I couldn't declare the list and initialise it immediately. Please sir is that normal??
@@ -55,7 +56,7 @@ public class Main {
         list2.add(0);
         list2.add(5);
 
-        System.out.println(Zeros_To_End.move_zeros_to_end(list2));
+//        System.out.println(Zeros_To_End.move_zeros_to_end(list2));
 
         //==============================================================================================================
 
@@ -77,7 +78,7 @@ public class Main {
         list3.add(4);
         list3.add(5);
 
-        System.out.println(Missing_Number.locate_missing_num(list3));
+//        System.out.println(Missing_Number.locate_missing_num(list3));
 
 
 
@@ -106,6 +107,24 @@ public class Main {
 
         //For First_Non_Repeating_Chars (QUESTION NUMBER 3)
         System.out.println(First_Non_Repeating_Chars.first_non_repeating_char("swiss"));
+
+
+
+//       I00                0              \\        //       00000
+//       I   0             0  0             \\      //              00
+//       I I0  0          0 00 0             \\    //                  00
+//       I I 0  0        0 0  0 0             \\  //                 00
+//       I I  0 0       0 000000 0             ||||              00
+//       I I 0  0      0 0      0 0            ||||                 00
+//       I I0  0      0 0        0 0           ||||                    00
+//       I   0       0 0          0 0          ||||                 00
+//       I00        0 0            0 0         ||||           00000
+
+
+
+
+        //For Reverse_Words_In_String (QUESTION NUMBER 2)
+        System.out.println(Valid_Anagram.check_validity_anagram("listen", "silent"));
 
     }
 
