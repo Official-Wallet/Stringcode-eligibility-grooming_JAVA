@@ -4,9 +4,11 @@ import day_1.Zeros_To_End;
 import day_2.First_Non_Repeating_Chars;
 import day_2.Reverse_Words_In_String;
 import day_2.Valid_Palindrome;
+import day_3.Two_Sum;
 import day_3.Valid_Anagram;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 
 public class Main {
@@ -122,6 +124,8 @@ public class Main {
 
 
 
+        //For Two_Sum (QUESTION NUMBER 1)
+        System.out.println(Arrays.toString(Two_Sum.sum(new int[]{2, 7, 11, 15}, 9)));
 
         //For Reverse_Words_In_String (QUESTION NUMBER 2)
         System.out.println(Valid_Anagram.check_validity_anagram("listen", "silent"));
